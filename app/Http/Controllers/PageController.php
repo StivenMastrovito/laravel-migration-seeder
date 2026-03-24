@@ -12,7 +12,7 @@ class PageController extends Controller
     }
 
     public function trains(){
-        $trains = Train::all();
+        $trains = Train::orderby('start_date', 'desc')->get();
     
         return view('trains', compact('trains'));
     }

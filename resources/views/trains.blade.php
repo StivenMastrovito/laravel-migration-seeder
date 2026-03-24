@@ -1,18 +1,5 @@
 @extends('layouts.master')
 
-@php
-    for($i = 0; $i < count($trains) - 1; $i++){
-        for($y = 1; $y < count($trains); $y++){
-            if ($trains[$i]['start_date'] > $trains[$y]['start_date']){
-                $var = $trains[$i];
-                $trains[$i] = $trains[$y];
-                $trains[$y]  = $var; 
-            }
-        }
-    }
-@endphp
-
-
 @section('content')
     <h1>TRENI</h1>
     <table class="table table-dark table-striped-columns">
